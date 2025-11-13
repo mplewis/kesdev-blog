@@ -16,7 +16,7 @@
     "@tailwindcss/typography": "^0.5.15",
     "@types/react": "^19.0.1",
     "@types/react-dom": "^19.0.2",
-    "astro": "^5.0.9",
+    "astro": "^5.15.6",
     "classnames": "^2.5.1",
     "dayjs": "^1.11.13",
     "react": "^19.0.0",
